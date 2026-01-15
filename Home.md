@@ -1,9 +1,15 @@
 
-<img width="512" height="512" alt="ChatGPT Image Jan 14, 2026, 06_22_45 PM" src="https://github.com/user-attachments/assets/80528a7b-19c6-46ad-b10a-85e11824e8a4" />  
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/affb074f-2663-4f9d-acb8-c3e21bc517d8" width="640" hight="320" alt="github banner">
+</p>
 
-Welcome to JoeSparkx's Wiki for BossMod Reborn.
 
-Please see the sidebar or the links below
+
+
+<p align="center">Welcome to JoeSparkx's Wiki for BossMod Reborn.</p>
+
+<p align="center">Please see the sidebar or the links below</p>  
+
 # Navigation
 [[1.Welcome]] <--- **Start Here**  
 [[2.Making-a-Boss-Module]]  
