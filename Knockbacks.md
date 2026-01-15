@@ -149,3 +149,134 @@ Look for:
 | AOE knockback | `SimpleKnockbacks` with `AOEShape` |
 | Wall-limited knockback | `SimpleKnockbacks` with `stopAtWall` |
 ---
+
+# Advanced Knockback Mechanics
+
+This page covers two very common combined mechanics:
+- Knockback + Towers
+- Knockback + Spreads
+
+These appear frequently in trials, raids, and savage encounters and are a major source of wipes if misread.
+
+---
+
+## Knockback + Towers
+
+### Pattern
+
+- Boss casts a knockback ability
+- Towers appear on the arena
+- Players must be knocked into towers to soak them
+- Missing a tower usually causes a wipe
+
+### Components Used
+
+- `SimpleKnockbacks`
+- `Towers`
+
+### Example
+
+```csharp
+class Knockback(BossModule module)
+    : Components.SimpleKnockbacks(module, ActionID.MakeSpell(AID.Knockback), 15)
+{
+}
+
+class Towers(BossModule module)
+    : Components.Towers(module, ActionID.MakeSpell(AID.Tower), 6)
+{
+}
+```
+
+### State Machine Activation
+
+```csharp
+TrivialPhase()
+    .ActivateOnEnter<Knockback>()
+    .ActivateOnEnter<Towers>();
+```
+
+### What this tells BossMod
+
+- When the boss casts `Knockback`, push players 15 yalms
+- Towers appear and must be soaked
+- The knockback arrows help players aim into towers
+
+### Common mistakes
+
+- Forgetting to activate both components
+- Wrong knockback distance (players overshoot towers)
+- Wrong tower radius
+- Towers spawning before knockback but activating too late
+
+---
+
+## Knockback + Spreads
+
+### Pattern
+
+- Boss applies spread markers
+- Boss casts a knockback
+- Players must spread first, then be knocked into safe positions
+
+### Components Used
+
+- `SimpleKnockbacks`
+- `SpreadFromCastTargets` or `SpreadFromIcon`
+
+### Example (cast-based spread)
+
+```csharp
+class Knockback(BossModule module)
+    : Components.SimpleKnockbacks(module, ActionID.MakeSpell(AID.Knockback), 20)
+{
+}
+
+class Spread(BossModule module)
+    : Components.SpreadFromCastTargets(module, ActionID.MakeSpell(AID.Spread), 5)
+{
+}
+```
+
+### Example (icon-based spread)
+
+```csharp
+class Spread(BossModule module)
+    : SpreadFromIcon(module, (uint)IconID.Spread, (uint)AID.SpreadExplosion, 5, 0)
+{
+}
+```
+
+### State Machine Activation
+
+```csharp
+TrivialPhase()
+    .ActivateOnEnter<Knockback>()
+    .ActivateOnEnter<Spread>();
+```
+
+### What this tells BossMod
+
+- Players must spread for the marker
+- Then be knocked into their final positions
+- BossMod shows both spread circles and knockback arrows
+
+### Common mistakes
+
+- Using cast spreads when the mechanic is icon-based
+- Wrong activation timing (spread appears too late)
+- Knockback distance pushes players into each other
+- Forgetting wall handling
+
+---
+
+## Final Notes
+
+Combined mechanics should always be tested carefully in replays.
+Small distance errors can completely change the mechanic outcome.
+
+When in doubt:
+- Slow down the replay
+- Watch player movement frame-by-frame
+- Adjust distances until landing positions match the real fight
+
