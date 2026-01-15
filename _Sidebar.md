@@ -1,5 +1,5 @@
 [[Home]]  
-[[1.Welcome]]  
+[[1.-Welcome]]  
 [[2.-Making-a-Boss-Module]]  
 [[2.1-Full-Class-Walkthrough]]  
 [[3.-Attack-Types]]  
