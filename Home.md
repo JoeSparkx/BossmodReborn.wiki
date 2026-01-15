@@ -21,7 +21,7 @@ Please see the sidebar or the links below
 ---
 # Links
 ### Links for the Combat Reborn Team
-[Discord Link](https://discord.gg/p54TZMPnC9)  
+[Combat Reborn Discord Link](https://discord.gg/p54TZMPnC9)  
 [Combat Reborn Repo](https://github.com/FFXIV-CombatReborn)  
 [BossMod Reborn Repo](https://github.com/FFXIV-CombatReborn/BossmodReborn)    
 
