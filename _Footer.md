@@ -1,4 +1,4 @@
-[[1.Home]]
+[[1.Welcome]]
 [[2.Making-a-Boss-Module]]
 [[3.Attack-Types]]
 [[4.Knockbacks]]
