@@ -2,3 +2,4 @@
 [[2.Making-a-Boss-Module]]
 [[3.Attack-Types]]
 [[4.Knockbacks]]
+[[5.Advanced-AOE-Mechanics]]
