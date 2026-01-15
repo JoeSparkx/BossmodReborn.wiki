@@ -222,6 +222,17 @@ class Chain(BossModule module)
 [Components.SimpleAOEs with AOEShapeRect](https://github.com/FFXIV-CombatReborn/BossmodReborn/blob/main/BossMod/Components/GenericAOEs.cs#L68)
 ---
 
+## How to choose the right component
 
+Ask yourself:
+
+- Is the AOE centered on the boss? → `SimpleAOEs` or `GenericAOEs`  
+- Is the AOE placed on the floor? → `SimpledAOEs` or `GenericAOEs` 
+- Is it attached to players? → `SpreadFromCastTargets` or `SpreadFromIcon`
+- Do players stack? → `StackWithCastTargets` or `StackWithIcon`
+- Is it a tether? → `Tethers`  
+- is it a Knockback? → `SimpleKnockbacks`  
+
+Most mechanics are just combinations of these building blocks.
 
 
