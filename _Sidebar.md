@@ -1,2 +1,2 @@
-[[Making-a-Module]]
+[[Making-a-Boss-Module]]
 [[Attack-Types]]
