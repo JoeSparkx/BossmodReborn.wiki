@@ -5,7 +5,7 @@ Welcome to JoeSparkx's Wiki for BossMod Reborn.
 
 Please see the sidebar or the links below
 # Navigation
-[[1.Welcome]]  
+[[1.Welcome]] <--- **Start Here**  
 [[2.Making-a-Boss-Module]]  
 [[3.Attack-Types]]  
 [[4.Knockbacks]]  
