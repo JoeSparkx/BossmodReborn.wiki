@@ -19,7 +19,13 @@ Please see the sidebar or the links below
 [[9‐3.Bossmod-Architecture-Overview]]  
 
 ---
+# Links
+### Links for the Combat Reborn Team
+[Discord Link](https://discord.gg/p54TZMPnC9)  
+[Combat Reborn Repo](https://github.com/FFXIV-CombatReborn)  
+[BossMod Reborn Repo](https://github.com/FFXIV-CombatReborn/BossmodReborn)    
 
+---
 ## Disclaimer
 
 This project is a community-driven, fan-made tool and documentation set.  
