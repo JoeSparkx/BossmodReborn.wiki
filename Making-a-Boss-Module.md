@@ -1,3 +1,4 @@
+[[Guides/Making-a-Module]]
 # Making a Boss Module
 
 This guide walks you through creating your first BossMod module from a replay.
