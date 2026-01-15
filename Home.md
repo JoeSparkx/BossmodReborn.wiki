@@ -4,7 +4,7 @@
 Welcome to the BossmodReborn wiki!
 
 Please see the sidebar or the links below
-
+# Navigation
 [[1.Welcome]]  
 [[2.Making-a-Boss-Module]]  
 [[3.Attack-Types]]  
