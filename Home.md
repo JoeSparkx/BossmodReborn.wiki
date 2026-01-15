@@ -1,7 +1,7 @@
 
 <img width="512" height="512" alt="ChatGPT Image Jan 14, 2026, 06_22_45 PM" src="https://github.com/user-attachments/assets/80528a7b-19c6-46ad-b10a-85e11824e8a4" />  
 
-Welcome to the BossmodReborn wiki!
+Welcome to JoeSparkx's Wiki for BossMod Reborn.
 
 Please see the sidebar or the links below
 # Navigation
