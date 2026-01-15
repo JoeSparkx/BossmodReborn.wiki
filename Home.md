@@ -1,3 +1,6 @@
+
+<img width="512" height="512" alt="ChatGPT Image Jan 14, 2026, 06_22_45 PM" src="https://github.com/user-attachments/assets/80528a7b-19c6-46ad-b10a-85e11824e8a4" />  
+
 Welcome to the BossmodReborn wiki!
 
 Please see the sidebar or the links below
@@ -14,3 +17,14 @@ Please see the sidebar or the links below
 [[9‐1.-Full-Mechanics-Index]]  
 [[9‐2.-Component-Cookbook]]  
 [[9‐3.Bossmod-Architecture-Overview]]  
+
+---
+
+## Disclaimer
+
+This project is a community-driven, fan-made tool and documentation set.
+It is **not affiliated with, endorsed by, sponsored by, or approved by Square Enix** in any way.
+Final Fantasy XIV and all associated trademarks, logos, and game assets are the property of Square Enix Co., Ltd.
+This Repo is also not owned or maintained by the developers of BossMod Reborn, Combat Reborn or BossMod (VBM).
+This documentation exists for educational, technical, and open-source development purposes only.
+If anything here breaks, explodes, or causes you to walk into a wall during a knockback — that’s on you 😄
