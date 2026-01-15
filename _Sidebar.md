@@ -1,6 +1,7 @@
 [[Home]]  
 [[1.Welcome]]  
 [[2.Making-a-Boss-Module]]  
+[[2.1-Full-Class-Walkthrough]]  
 [[3.Attack-Types]]  
 [[4.Knockbacks]]  
 [[5.Advanced-AOE-Mechanics]]  
