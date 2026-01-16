@@ -6,7 +6,7 @@
 
 
 
-<p align="center">Welcome to JoeSparkx's Wiki for BossMod Reborn.</p>
+<p align="center">Welcome to JoeSparkx's Wiki for making modules with BossMod Reborn.</p>
 
 <p align="center">Please see the sidebar or the links below</p>  
 
