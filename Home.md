@@ -16,6 +16,8 @@
 [[2.1-Full-Class-Walkthrough]]  
 [[2.1.1-The-State-Machine]]  
 [[2.1.2-Advanced-State-Machine]]    
+[[2.1.3.-State-Machine-Deep-Dive]]  
+[[2.1.4-State-Machine-Troubleshooting]]  
 [[2.2.-Attack-Types]]  
 [[2.3.-Knockbacks]]  
 [[2.4.-Advanced-AOE-Mechanics]]  
